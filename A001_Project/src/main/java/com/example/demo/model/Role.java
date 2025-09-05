@@ -1,0 +1,8 @@
+package com.example.demo.model;
+
+public class Role {
+	
+	private int role_id;
+	private String role_name;
+
+}
